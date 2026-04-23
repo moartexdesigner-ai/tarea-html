@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Moartex Inputs</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #f3e8ff, #ffffff);
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #7c3aed;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 900px;
+            margin: auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-radius: 15px;
+            background: #fafafa;
+            transition: 0.3s;
+        }
+
+        .input-group:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(124,58,237,0.2);
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #7c3aed;
+            box-shadow: 0 0 5px #c084fc;
+        }
+
+        p {
+            font-size: 13px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        /* Botones */
+        input[type="submit"],
+        input[type="reset"],
+        input[type="button"] {
+            background: #7c3aed;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover,
+        input[type="button"]:hover {
+            background: #5b21b6;
+        }
+
+        /* Checkbox y radio alineados */
+        .inline {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Moartex - Tipos de Input 💜</h1>
+
+    <form>
+
+        <div class="input-group">
+            <label>Nombre:</label>
+            <input type="text" placeholder="Escribe tu nombre">
+            <p>Permite ingresar texto simple.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Contraseña:</label>
+            <input type="password">
+            <p>Oculta los caracteres ingresados.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Email:</label>
+            <input type="email" placeholder="correo@moartex.com">
+            <p>Valida formato de correo electrónico.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Número:</label>
+            <input type="number">
+            <p>Permite ingresar solo números.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Teléfono:</label>
+            <input type="tel">
+            <p>Permite ingresar números telefónicos.</p>
+        </div>
+
+        <div class="input-group">
+            <label>URL:</label>
+            <input type="url">
+            <p>Valida direcciones web.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Fecha:</label>
+            <input type="date">
+            <p>Selector de fecha.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Hora:</label>
+            <input type="time">
+            <p>Selector de hora.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Color favorito:</label>
+            <input type="color">
+            <p>Permite elegir un color.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Subir archivo:</label>
+            <input type="file">
+            <p>Permite subir archivos.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Rango:</label>
+            <input type="range" min="0" max="100">
+            <p>Selector tipo slider.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Checkbox:</label>
+            <div class="inline">
+                <input type="checkbox"> Opción 1
+            </div>
+            <p>Permite múltiples selecciones.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Género:</label>
+            <div class="inline">
+                <input type="radio" name="genero"> Masculino
+                <input type="radio" name="genero"> Femenino
+            </div>
+            <p>Permite seleccionar una sola opción.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Búsqueda:</label>
+            <input type="search">
+            <p>Campo optimizado para búsquedas.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Mes:</label>
+            <input type="month">
+            <p>Selector de mes y año.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Semana:</label>
+            <input type="week">
+            <p>Selecciona una semana.</p>
+        </div>
+
+        <div class="input-group">
+            <label>Fecha y hora:</label>
+            <input type="datetime-local">
+            <p>Selecciona fecha y hora.</p>
+        </div>
+
+        <div class="input-group">
+            <input type="submit" value="Enviar">
+            <p>Envía el formulario.</p>
+        </div>
+
+        <div class="input-group">
+            <input type="reset" value="Restablecer">
+            <p>Reinicia los valores.</p>
+        </div>
+
+        <div class="input-group">
+            <input type="button" value="Botón">
+            <p>Botón sin acción.</p>
+        </div>
+
+        <div class="input-group">
+            <input type="hidden" value="valor_oculto">
+            <p>Campo oculto no visible.</p>
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
